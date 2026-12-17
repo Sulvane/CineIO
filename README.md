@@ -1,8 +1,9 @@
 # cineio
 
-A single-binary Go port of the Cinemana Stremio add-on. It resolves IMDb movie
-and episode IDs, returns direct Cinemana video URLs, and serves Arabic and
-English subtitles as UTF-8 WebVTT. Video traffic goes directly to Cinemana.
+A single-binary Go port of [Cinemana Stremio](https://github.com/nem64/Cinemana-Stremio)
+by [nem64](https://github.com/nem64). It resolves IMDb movie and episode IDs,
+returns direct Cinemana video URLs, and serves Arabic and English subtitles as
+UTF-8 WebVTT. Video traffic goes directly to Cinemana.
 
 ## Run
 
@@ -90,3 +91,8 @@ response can end early. There is no limit on the number of subtitle lines.
 For a memory-constrained host, you can set the Go runtime's soft memory limit,
 for example `GOMEMLIMIT=16MiB ./cineio`. Lower values can increase CPU use for
 garbage collection. This setting does not cap total process memory.
+
+## Credits
+
+Original add-on and inspiration: [Cinemana-Stremio](https://github.com/nem64/Cinemana-Stremio)
+by [nem64](https://github.com/nem64).
