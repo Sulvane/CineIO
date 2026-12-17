@@ -1,0 +1,34 @@
+# Compiled binaries
+/cineio
+/cineio.exe
+/cineio-*
+
+# Release artifacts
+/dist/
+
+# Go test, coverage and profiling output
+*.test
+*.out
+*.prof
+*.coverprofile
+go.work
+go.work.sum
+
+# Nix and direnv
+/result
+/result-*
+/.direnv/
+
+# Local environment
+/.env
+/.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
